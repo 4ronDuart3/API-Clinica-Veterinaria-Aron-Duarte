@@ -1,0 +1,64 @@
+{
+  "dueños": [
+    {
+      "id": 1,
+      "nombre": "Aron",
+      "telefono": "+54...",
+      "mascota": "Carmela"
+    },
+    {
+      "id": 2,
+      "nombre": "Vicotria",
+      "telefono": "+54...",
+      "mascota": "corbata"
+    },
+    {
+      "id": 3,
+      "nombre": "Maria",
+      "telefono": "+54...",
+      "mascota": "Bigotes"
+    }
+  ],
+  "mascotas": [
+    {
+      "id": 1,
+      "especie": "perro",
+      "nombre": "Carmela",
+      "raza": "jack russel",
+      "dueño": "Aron",
+      "edad": 7,
+      "vacunas": "rabia, parvovirus",
+      "dueñoId": 1
+    },
+    {
+      "id": 2,
+      "especie": "perro",
+      "nombre": "Carmela",
+      "raza": "jack russel",
+      "dueño": "Aron",
+      "edad": 6,
+      "vacunas": "rabia, parvovirus",
+      "dueñoId": 1
+    },
+    {
+      "id": 3,
+      "nombre": "Carmela",
+      "raza": "jack russel",
+      "dueño": "Aron",
+      "edad": 6,
+      "vacunas": "rabia, parvovirus",
+      "dueñoId": 1,
+      "especie": "perro"
+    },
+    {
+      "id": 4,
+      "especie": "gato",
+      "nombre": "Bigotes",
+      "raza": "angora",
+      "dueño": "Maria",
+      "edad": 10,
+      "vacunas": "rabia, moquillo",
+      "dueñoId": 3
+    }
+  ]
+}
