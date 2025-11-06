@@ -60,5 +60,74 @@
       "vacunas": "rabia, moquillo",
       "dueñoId": 3
     }
+  ],
+  "turnos": [
+    {
+      "id": 1,
+      "mascotaId": 1,
+      "fecha": "22/2/2025",
+      "motivo": "Vacunación",
+      "estado": "Completado"
+    },
+    {
+      "id": 2,
+      "mascotaId": 3,
+      "fecha": "15/1/2026",
+      "motivo": "Chequeo anual",
+      "estado": "Pendiente"
+    }
+  ],
+  "vacunas": [
+    {
+      "id": 1,
+      "mascotaId": 1,
+      "fecha": "21/11/2024",
+      "nombreVacuna": "parvovirus, moquillo, rabia",
+      "proximaDosis": "22/2/2026"
+    },
+    {
+      "id": 2,
+      "mascotaId": 2,
+      "fecha": "21/6/2024",
+      "nombreVacuna": "moquillo",
+      "proximaDosis": "15/12/2025"
+    }
+  ],
+  "diagnosticos": [
+    {
+      "id": 1,
+      "mascotaId": 1,
+      "fecha": "22/2/2025",
+      "descripcion": "Paciente presenta buen estado general, se aplica vacunación."
+    },
+    {
+      "id": 2,
+      "mascotaId": 1,
+      "fecha": "21/11/2024",
+      "descripcion": "Paciente presenta caries dental leve"
+    }
+  ],
+  "tratamientos": [
+    {
+      "id": 1,
+      "mascotaId": 1,
+      "fecha": "21/11/2024",
+      "descripcion": "tratamientos basicos",
+      "costo": 6500
+    },
+    {
+      "id": 2,
+      "mascotaId": 1,
+      "fecha": "21/11/2024",
+      "descripcion": "se le aplicaron las vacunas correspondientes",
+      "costo": 0
+    },
+    {
+      "id": 3,
+      "mascotaId": 1,
+      "fecha": "21/11/2024",
+      "descripcion": "Limpieza dental",
+      "costo": 12000
+    }
   ]
 }
