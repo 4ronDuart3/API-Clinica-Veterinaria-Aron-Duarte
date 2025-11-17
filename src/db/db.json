@@ -129,5 +129,20 @@
       "descripcion": "Limpieza dental",
       "costo": 12000
     }
+  ],
+  "historial": [
+    {
+      "id": 1,
+      "mascotaId": 1,
+      "dueñoId": 1,
+      "visitas": 2,
+      "fechas" : "22/2/2025",
+      "motivos": "Chequeo anual, Vacunación",
+      "diagnosticos": "Paciente presenta buen estado general, se aplica vacunación.; Paciente presenta caries dental leve",
+      "tratamientos": "Ninguno; tratamientos basicos, se le aplicaron las vacunas correspondientes, Limpieza dental",
+      "costosTotales": "6500, 12000"
+      
+    }
   ]
 }
+    

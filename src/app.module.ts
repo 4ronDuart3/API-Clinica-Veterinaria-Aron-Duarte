@@ -13,10 +13,12 @@ import { VacunasService} from './vacunas/vacunas/vacunas.service';
 import { VacunasController } from './vacunas/vacunas/vacunas.controller';
 import { DiagnosticoService } from './diagnosticos/diagnostico/diagnostico.service';
 import { DiagnosticoController } from './diagnosticos/diagnostico/diagnostico.controller';
+import { HistorialService } from './historial/historial.service';
+import { HistorialController } from './historial/historial.controller';
 
 @Module({
   imports: [],
-  controllers: [AppController, MascotasController, DueñosController, TurnosController, TratamientosController, VacunasController, DiagnosticoController],
-  providers: [AppService, MascotasService, DueñosService, TurnosService, TratamientosService, VacunasService, DiagnosticoService],
+  controllers: [AppController, MascotasController, DueñosController, TurnosController, TratamientosController, VacunasController, DiagnosticoController, HistorialController],
+  providers: [AppService, MascotasService, DueñosService, TurnosService, TratamientosService, VacunasService, DiagnosticoService, HistorialService],
 })
 export class AppModule {}
